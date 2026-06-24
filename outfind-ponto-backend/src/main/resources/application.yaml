@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: outfind-ponto
+
+server:
+  port: 9090
